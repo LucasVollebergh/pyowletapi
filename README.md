@@ -9,8 +9,10 @@ This is the maintained continuation of [pyowletapi](https://github.com/ryanbdcla
 
 ## Install
 
+This library is not published on PyPI. The [Owlet integration](https://github.com/lucasvollebergh/owlet) ships a copy in `custom_components/owlet/owletapi`. To use it elsewhere, install it from GitHub:
+
 ```bash
-pip install pyowletapi-ng
+pip install "pyowletapi-ng @ git+https://github.com/lucasvollebergh/pyowletapi@main"
 ```
 
 The import package is `pyowletapi_ng`, so it can be installed next to the original `pyowletapi` without conflicts.

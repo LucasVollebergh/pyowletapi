@@ -22,4 +22,4 @@ First release as `pyowletapi-ng`, the maintained continuation of [pyowletapi](ht
 - `timeout` and `activation_interval` options on `OwletAPI`.
 - `Sock.last_updated_at` with the UTC time of the latest vitals.
 - Network errors and timeouts raise `OwletConnectionError`.
-- Offline test suite, CI and PyPI publishing via Trusted Publishing.
+- Offline test suite and CI. Not published on PyPI, the Owlet integration ships a copy.

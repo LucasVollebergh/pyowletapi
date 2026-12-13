@@ -152,6 +152,9 @@ VITALS_2: dict[type, dict[PropertyKey, str]] = {
     },
 }
 
+# Client identifiers of the official Owlet mobile app (Firebase API key and
+# Ayla app id/secret). They are public, ship in every copy of the app and only
+# identify the app; access still needs the user's own Owlet login.
 REGION_INFO: dict[str, dict[str, str]] = {
     "world": {
         "url_mini": "https://ayla-sso.owletdata.com/mini/",
